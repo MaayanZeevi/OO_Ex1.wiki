@@ -5,7 +5,7 @@
 1. Without arguments, build empty instance
 2. Init from enum and two functions(could be instance of Monom/Polynom/another ComplexFunction)
 3. Init from string(the enum) and two functions
-4.Init from one function
+4. Init from one function
 5. Init from string
 
 * Plus:Performs a Plus operation on two functions
