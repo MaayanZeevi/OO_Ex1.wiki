@@ -19,3 +19,5 @@
 * equals (return true if two polynoms are the same).
 * find the root and area (compute Riemann's integral) functions.
 * toString- returns a string (of the polynom).
+
+this class used java ArrrayList class for the implemention
