@@ -1,5 +1,5 @@
 ### This class represents a list of Monoms defined by the structure a1x^b1+a2x^b2+…+an*x^bn. 
-### The class Polynom supports some functions as:
+### The class Polynom supports some methods as:
 
 * Constructor: 
 1. Init from string.
