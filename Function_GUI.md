@@ -12,3 +12,4 @@ note-these methods are implements from LinkedList (build in class in Java):
 size, isEmpty, iterator, toArray, add, addAll, containsAll, removeAll, retainAll, remove, clear
 
 https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html
+note- this class used java LinkedList class for the implemention
